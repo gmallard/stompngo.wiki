@@ -18,5 +18,6 @@ The author runs tests using the scripts below.
 
 * Short Tests. See See [Short Tests](wiki/short-tests).
 * Lengthy Tests. See See [Lengthy Tests](wiki/lengthy-tests).
+* Heartbeat Race Tests. See See [Heartbeat Race Tests](wiki/heartbeatraces-tests).
 
 
