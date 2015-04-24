@@ -3,7 +3,7 @@ Heartbeat race test script used locally.
 ```
 #!/bin/sh
 #
-
+set -x
 # AMQ - 1.1
 pref="STOMP_PORT=61613 STOMP_TEST11p=1.1 STOMP_HB11LONG=y STOMP_AMQ11=y go test -v -race -timeout 10m30s -run TestHB11"
 echo =============== AMQ 1.1 ===============
