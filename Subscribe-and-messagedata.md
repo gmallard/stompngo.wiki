@@ -9,7 +9,7 @@ Stomp 1.0
 
 If the caller does supply a subscription id, that id is used.  The MessageData channel returned is a subscription unique channel, based on the id.  The supplied id MUST be unique to the session.
 
-If the caller does ***not*** supply a subscription id, one is not used.  The MessageData channel returned is the shared connection level stonpngo.Connection.MessageData channel.  Note:  this can cause coordination difficulties for Stomp 1.0 clients using multiple subscriptions concurrently.  The client is responsible for any coordination required.
+If the caller does ***not*** supply a subscription id, one is not used.  The MessageData channel returned is the shared connection level stompngo.Connection.MessageData channel.  Note:  this can cause coordination difficulties for Stomp 1.0 clients using multiple subscriptions concurrently.  The client is responsible for any coordination required.
 
 Stomp 1.1+
 ==========
@@ -22,5 +22,10 @@ Unsubscribe
 ===========
 
 For a Stomp 1.1+ connection, the unique subscription id in use for the destination MUST be used when Unsubscribe for the destination is called.
+
+RECEIPTs
+========
+
+Receipts are never received on a subscription unique MessageData channel.  They are ***always*** queued to the shared connection level stompngo.Connection.MessageData channel.  The reason for this behavior is because RECEIPT frames do ***not*** contain a *subscription* Header (per the STOMP specifications).
 
 
