@@ -20,4 +20,16 @@ The author runs tests using the scripts below.
 * Lengthy Tests. See See [Lengthy Tests](wiki/lengthy-tests).
 * Heartbeat Race Tests. See See [Heartbeat Race Tests](wiki/heartbeatraces-tests).
 
+RECEIPTs
+========
 
+Receipts are ***never*** received on a subscription unique MessageData channel.
+They are ***always*** queued to the shared connection level
+stompgo.Connection.MessageData channel.
+
+The reason for this behavior is 
+because RECEIPT frames do ***not*** contain a *subscription* Header 
+(per the STOMP specifications).
+
+See the https://github.com/gmallard/stompngo_examples package for several
+examples.
