@@ -33,3 +33,10 @@ because RECEIPT frames do ***not*** contain a *subscription* Header
 
 See the https://github.com/gmallard/stompngo_examples package for several
 examples.
+
+Heart Beats
+===========
+
+See [Heat Beats](wiki/heartbeats) for guidance on using STOMP heartbeats.
+
+
