@@ -37,6 +37,6 @@ examples.
 Heart Beats
 ===========
 
-See [Heat Beats](wiki/Heart Beats) for guidance on using STOMP heartbeats.
+See [Heat Beats](wiki/Heart-Beats) for guidance on using STOMP heartbeats.
 
 
