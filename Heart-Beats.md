@@ -1,5 +1,5 @@
 
-STOMP specification levels 1.1 and 1.2 specify in detail a heat-beating mechanism that may optionally be used between a STOMP client and a message broker.
+STOMP specification levels 1.1 and 1.2 specify in detail a heart-beating mechanism that may optionally be used between a STOMP client and a message broker.
 
 This mechanism can be used to test the health of the underlying TCP connection.
 
