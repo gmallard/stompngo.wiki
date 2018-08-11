@@ -53,4 +53,3 @@ Note that RECEIPT and ERROR frames are never discarded.
 The client issues UNSUBSCRIBE normally.
 
 ### UNSUBSCRIBE Requirements
-
