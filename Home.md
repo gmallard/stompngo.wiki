@@ -39,4 +39,9 @@ Heart Beats
 
 See [Heat Beats](wiki/Heart-Beats) for guidance on using STOMP heartbeats.
 
+Issue 25 Notes
+==============
+
+See [Issue 25 Notes](wiki/Issue-25) for notes on issue 24, and a STOMP protocol extension to address the original issue.
+
 
