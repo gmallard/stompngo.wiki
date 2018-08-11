@@ -54,7 +54,7 @@ The client issues UNSUBSCRIBE normally.
 
 ### Example Client
 
-An example client that uses this extension functionality can be found:
+An example client that uses this extension functionality can be found here:
 
 [Variable Message Getter](https://github.com/gmallard/stompngo_examples/tree/dev/adhoc/varmGetter)
 
