@@ -52,9 +52,12 @@ Note that RECEIPT and ERROR frames are never discarded.
 
 The client issues UNSUBSCRIBE normally.
 
+### Limitations
+
+If this extension is used, expect that applications depending on proper flows of RECEIPT frames are unlikely to work as designed.
+
 ### Example Client
 
-### UNSUBSCRIBE Requirements
 An example client that uses this extension functionality can be found here:
 
 [Variable Message Getter](https://github.com/gmallard/stompngo_examples/tree/dev/adhoc/varmGetter)
