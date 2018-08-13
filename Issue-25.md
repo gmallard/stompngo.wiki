@@ -26,7 +26,7 @@ In order to provide a client with the ability to implement the above described b
 
 ## Client Requirements
 
-This essentially implements a stompngo specific extension to the STOMP protocol.  This extension operates per below.
+This essentially implements a *stompngo* specific extension to the STOMP protocol.  This extension operates per below.
 
 The client **must** know a priori how many messages are to be received from a given queue.
 
@@ -54,6 +54,7 @@ The client issues UNSUBSCRIBE normally.
 
 ### Example Client
 
+### UNSUBSCRIBE Requirements
 An example client that uses this extension functionality can be found here:
 
 [Variable Message Getter](https://github.com/gmallard/stompngo_examples/tree/dev/adhoc/varmGetter)
