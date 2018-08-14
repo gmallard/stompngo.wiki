@@ -62,3 +62,37 @@ An example client that uses this extension functionality can be found here:
 
 [Variable Message Getter](https://github.com/gmallard/stompngo_examples/tree/dev/adhoc/varmGetter)
 
+# Workaround 2
+
+In order to provide a client with an alternative to implement the above described behavior, 512e8d8 was comitted.
+
+
+## Client Requirements
+
+This essentially implements a *stompngo* specific extension to the STOMP protocol.  This extension operates per below.
+
+### SUBSCRIBE Requirements
+
+The client uses SUBSCRIBE as per normal.
+
+### UNSUBSCRIBE Requirements
+
+The *stompngo* client program must add a user header to the UNSUBSCRIBE for a queue.  An example of such a header is:
+
+```
+sng_drnow:xxxx
+```
+
+The header key *sng_drnow* is meant to mean "stompngo drain now".
+
+The header value *xxxx* is a numeric value which is the maximum number of milliseconds the extension will wait before assuming the queue is totally drained.  The extension then sends the UNSUBSCRIBE frame as normal.
+
+### Limitations
+
+If this extension is used, expect that applications depending on proper flows of RECEIPT frames are unlikely to work as designed.
+
+### Example Client
+
+An example client that uses this extension functionality can be found here:
+
+[Variable Message Getter 2](https://github.com/gmallard/stompngo_examples/tree/dev/adhoc/varmGetter2)
