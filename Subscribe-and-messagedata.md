@@ -28,4 +28,9 @@ RECEIPTs
 
 Receipts are never received on a subscription unique MessageData channel.  They are ***always*** queued to the shared connection level stompngo.Connection.MessageData channel.  The reason for this behavior is because RECEIPT frames do ***not*** contain a *subscription* Header (per the STOMP specifications).
 
+ERRORs
+========
+
+Errors are never received on a subscription unique MessageData channel.  They are ***always*** queued to the shared connection level stompngo.Connection.MessageData channel.  The reason for this behavior is because ERROR frames do ***not*** contain a *subscription* Header (per the STOMP specifications).
+
 
